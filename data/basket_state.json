@@ -1,12 +1,6 @@
 {
-  "position": {
-    "coin": "ETH",
-    "side": "short",
-    "entry_price": 1733.9,
-    "entry_ms": 1795762799999,
-    "extreme": 1603.0
-  },
-  "equity": 104.52026523682724,
+  "position": null,
+  "equity": 108.61297618168535,
   "trades": [
     {
       "coin": "XRP",
@@ -40,11 +34,22 @@
       "return_pct": -2.2831,
       "pnl_usd": -2.4421,
       "equity_after": 104.5203
+    },
+    {
+      "coin": "ETH",
+      "side": "short",
+      "entry_time": "2026-11-27 06:59",
+      "exit_time": "2026-11-29 18:59",
+      "entry_price": 1733.9,
+      "exit_price": 1667.12,
+      "return_pct": 3.9157,
+      "pnl_usd": 4.0927,
+      "equity_after": 108.613
     }
   ],
   "trades_today": {
-    "date": "2026-11-27",
-    "count": 1
+    "date": "2026-11-29",
+    "count": 0
   },
-  "last_processed_candle_ms": 1795971599999
+  "last_processed_candle_ms": 1795996799999
 }
