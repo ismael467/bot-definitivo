@@ -1,6 +1,12 @@
 {
-  "position": null,
-  "equity": 108.61297618168535,
+  "position": {
+    "coin": "ZEC",
+    "side": "short",
+    "entry_price": 850.37,
+    "entry_ms": 1796097599999,
+    "extreme": 836.24
+  },
+  "equity": 104.33780234228779,
   "trades": [
     {
       "coin": "XRP",
@@ -45,11 +51,22 @@
       "return_pct": 3.9157,
       "pnl_usd": 4.0927,
       "equity_after": 108.613
+    },
+    {
+      "coin": "ZEC",
+      "side": "short",
+      "entry_time": "2026-12-01 01:59",
+      "exit_time": "2026-12-01 02:59",
+      "entry_price": 825.36,
+      "exit_price": 858.3744,
+      "return_pct": -3.9362,
+      "pnl_usd": -4.2752,
+      "equity_after": 104.3378
     }
   ],
   "trades_today": {
-    "date": "2026-11-30",
-    "count": 0
+    "date": "2026-12-01",
+    "count": 2
   },
-  "last_processed_candle_ms": 1796075999999
+  "last_processed_candle_ms": 1796122799999
 }
