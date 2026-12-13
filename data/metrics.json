@@ -13,5 +13,10 @@
     "trades": 5,
     "sum_return_pct": 27.61
   },
-  "open_position": null
+  "open_position": {
+    "side": "short",
+    "entry_price": 1484.4,
+    "entry_ms": 1797152399999,
+    "extreme": 1462.6
+  }
 }
