@@ -1,5 +1,11 @@
 {
-  "position": null,
+  "position": {
+    "coin": "ZEC",
+    "side": "short",
+    "entry_price": 665.59,
+    "entry_ms": 1797515999999,
+    "extreme": 655.69
+  },
   "equity": 115.34584907051897,
   "trades": [
     {
@@ -115,7 +121,7 @@
   ],
   "trades_today": {
     "date": "2026-12-17",
-    "count": 0
+    "count": 1
   },
-  "last_processed_candle_ms": 1797497999999
+  "last_processed_candle_ms": 1797523199999
 }

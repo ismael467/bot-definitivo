@@ -19,5 +19,11 @@
       "sum_return_pct": -5.17
     }
   },
-  "open_position": null
+  "open_position": {
+    "coin": "ZEC",
+    "side": "short",
+    "entry_price": 665.59,
+    "entry_ms": 1797515999999,
+    "extreme": 655.69
+  }
 }
