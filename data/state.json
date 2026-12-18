@@ -1,5 +1,10 @@
 {
-  "position": null,
+  "position": {
+    "side": "short",
+    "entry_price": 1473.3,
+    "entry_ms": 1797548399999,
+    "extreme": 1429.9
+  },
   "equity": 137.73125658409384,
   "trades": [
     {
@@ -65,7 +70,7 @@
   ],
   "trades_today": {
     "date": "2026-12-17",
-    "count": 0
+    "count": 1
   },
-  "last_processed_candle_ms": 1797541199999
+  "last_processed_candle_ms": 1797555599999
 }
