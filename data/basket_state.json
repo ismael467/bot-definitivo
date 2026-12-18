@@ -1,12 +1,6 @@
 {
-  "position": {
-    "coin": "XRP",
-    "side": "short",
-    "entry_price": 0.7797,
-    "entry_ms": 1797544799999,
-    "extreme": 0.74776
-  },
-  "equity": 112.48023654871994,
+  "position": null,
+  "equity": 112.6725604337556,
   "trades": [
     {
       "coin": "XRP",
@@ -128,11 +122,22 @@
       "return_pct": -2.4844,
       "pnl_usd": -2.8656,
       "equity_after": 112.4802
+    },
+    {
+      "coin": "XRP",
+      "side": "short",
+      "entry_time": "2026-12-17 21:59",
+      "exit_time": "2026-12-18 21:59",
+      "entry_price": 0.7797,
+      "exit_price": 0.77767,
+      "return_pct": 0.171,
+      "pnl_usd": 0.1923,
+      "equity_after": 112.6726
     }
   ],
   "trades_today": {
-    "date": "2026-12-17",
-    "count": 2
+    "date": "2026-12-18",
+    "count": 0
   },
-  "last_processed_candle_ms": 1797616799999
+  "last_processed_candle_ms": 1797631199999
 }
