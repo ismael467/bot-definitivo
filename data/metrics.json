@@ -1,22 +1,17 @@
 {
-  "equity": 137.82,
-  "total_return_pct": 37.82,
-  "closed_trades": 7,
-  "win_rate_pct": 100.0,
-  "profit_factor": null,
-  "max_drawdown_pct": 0.0,
+  "equity": 132.94,
+  "total_return_pct": 32.94,
+  "closed_trades": 8,
+  "win_rate_pct": 87.5,
+  "profit_factor": 9.41,
+  "max_drawdown_pct": 3.54,
   "long": {
     "trades": 0,
     "sum_return_pct": 0
   },
   "short": {
-    "trades": 7,
-    "sum_return_pct": 33.34
+    "trades": 8,
+    "sum_return_pct": 29.8
   },
-  "open_position": {
-    "side": "short",
-    "entry_price": 1519.9,
-    "entry_ms": 1797634799999,
-    "extreme": 1513.7
-  }
+  "open_position": null
 }
