@@ -3,7 +3,7 @@
     "side": "short",
     "entry_price": 1519.9,
     "entry_ms": 1797634799999,
-    "extreme": 1519.9
+    "extreme": 1513.7
   },
   "equity": 137.8249005352561,
   "trades": [
@@ -82,5 +82,5 @@
     "date": "2026-12-18",
     "count": 1
   },
-  "last_processed_candle_ms": 1797634799999
+  "last_processed_candle_ms": 1797652799999
 }
