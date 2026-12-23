@@ -1,0 +1,42 @@
+name: ETH bot TESTNET (Hyperliquid)
+
+on:
+  schedule:
+    - cron: "35 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: testnet-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-testnet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt -r live/requirements.txt
+      - name: Ejecutar bot testnet
+        env:
+          HL_NETWORK: testnet
+          HL_ACCOUNT_ADDRESS: ${{ secrets.HL_ACCOUNT_ADDRESS }}
+          HL_API_PRIVATE_KEY: ${{ secrets.HL_API_PRIVATE_KEY }}
+        run: python live/run_testnet.py
+      - name: Rellenar decisiones pendientes del paper
+        if: always()
+        run: python live/compare_paper.py || true
+      - name: Commit del estado testnet
+        if: always()
+        run: |
+          git config user.name "testnet-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add live/state_testnet.json live/log_testnet.csv 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "testnet: actualizar estado ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((i * 5)); done
+          echo "No se pudo hacer push tras 5 intentos"; exit 1

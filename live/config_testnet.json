@@ -1,0 +1,7 @@
+{
+  "notional_usdc": 100.0,
+  "smoke_notional_usdc": 20.0,
+  "stop_pct": 0.04,
+  "slippage": 0.01,
+  "max_signal_age_h": 3
+}

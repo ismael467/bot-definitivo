@@ -1,2 +1,9 @@
 __pycache__/
 *.pyc
+
+# Credenciales (nunca al repo)
+.env
+*.env
+!.env.example
+# Salidas locales del smoke test
+live/smoke_resultado_*.txt
