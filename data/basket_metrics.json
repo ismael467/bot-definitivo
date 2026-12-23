@@ -19,5 +19,11 @@
       "sum_return_pct": -7.65
     }
   },
-  "open_position": null
+  "open_position": {
+    "coin": "ETH",
+    "side": "short",
+    "entry_price": 1546.2,
+    "entry_ms": 1797983999999,
+    "extreme": 1516.6
+  }
 }
