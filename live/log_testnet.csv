@@ -1,0 +1,2 @@
+hora_utc,accion,vela_utc,vela_ms,retraso_h,lado,precio_senal_mainnet,precio_ejec_testnet,tamano_eth,comision_usdc,stop,oid,segundos_sin_stop,decision_paper,nota
+2026-12-23 17:38:18,CHECK,2026-12-23 16:59,1798045199999,,plano,,,,,,,,pendiente,modo unifiedAccount | USDC 997.92 (en uso 0.00) | perp accountValue 0.00; sin_stop acumulado: 0 anomalos (0.0 s); hueco entrada->stop 0.0 s en 0 entradas
