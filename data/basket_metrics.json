@@ -19,5 +19,11 @@
       "sum_return_pct": -7.65
     }
   },
-  "open_position": null
+  "open_position": {
+    "coin": "XRP",
+    "side": "short",
+    "entry_price": 0.80341,
+    "entry_ms": 1798138799999,
+    "extreme": 0.79127
+  }
 }
