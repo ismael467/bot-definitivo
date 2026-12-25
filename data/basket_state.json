@@ -1,5 +1,11 @@
 {
-  "position": null,
+  "position": {
+    "coin": "XRP",
+    "side": "short",
+    "entry_price": 0.81865,
+    "entry_ms": 1798207199999,
+    "extreme": 0.80564
+  },
   "equity": 106.82254061238733,
   "trades": [
     {
@@ -192,7 +198,7 @@
   ],
   "trades_today": {
     "date": "2026-12-25",
-    "count": 0
+    "count": 1
   },
-  "last_processed_candle_ms": 1798192799999
+  "last_processed_candle_ms": 1798217999999
 }
