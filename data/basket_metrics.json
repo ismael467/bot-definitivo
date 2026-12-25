@@ -1,14 +1,14 @@
 {
-  "equity": 109.52,
-  "total_return_pct": 9.52,
-  "closed_trades": 16,
-  "win_rate_pct": 62.5,
-  "profit_factor": 1.57,
-  "max_drawdown_pct": 5.78,
+  "equity": 106.82,
+  "total_return_pct": 6.82,
+  "closed_trades": 17,
+  "win_rate_pct": 58.8,
+  "profit_factor": 1.38,
+  "max_drawdown_pct": 7.39,
   "by_coin": {
     "XRP": {
-      "trades": 6,
-      "sum_return_pct": 3.43
+      "trades": 7,
+      "sum_return_pct": 0.97
     },
     "ETH": {
       "trades": 6,
@@ -19,11 +19,5 @@
       "sum_return_pct": -7.65
     }
   },
-  "open_position": {
-    "coin": "XRP",
-    "side": "short",
-    "entry_price": 0.80341,
-    "entry_ms": 1798138799999,
-    "extreme": 0.79127
-  }
+  "open_position": null
 }
