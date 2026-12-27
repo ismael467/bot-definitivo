@@ -1,0 +1,39 @@
+name: BTC paper-trading bot (Hyperliquid)
+
+on:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: btc-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  run-btc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Ejecutar bot BTC
+        run: python src/run_btc.py
+      - name: Mantener el cron activo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/btc-bot.yml/enable" || true
+      - name: Commit del estado
+        run: |
+          git config user.name "rsi-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/btc_state.json data/btc_trades_log.csv data/btc_metrics.json
+          git diff --cached --quiet || git commit -m "btc: actualizar estado ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((i * 5)); done
+          echo "No se pudo hacer push tras 5 intentos"; exit 1
