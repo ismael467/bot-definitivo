@@ -1,11 +1,6 @@
 {
-  "position": {
-    "side": "long",
-    "entry_price": 1534.6,
-    "entry_ms": 1798462799999,
-    "extreme": 1659.0
-  },
-  "equity": 138.3025670490807,
+  "position": null,
+  "equity": 143.40882652000113,
   "trades": [
     {
       "side": "short",
@@ -106,11 +101,21 @@
       "return_pct": 0.2021,
       "pnl_usd": 0.279,
       "equity_after": 138.3026
+    },
+    {
+      "side": "long",
+      "entry_time": "2026-12-28 12:59",
+      "exit_time": "2026-12-31 16:59",
+      "entry_price": 1534.6,
+      "exit_price": 1592.64,
+      "return_pct": 3.6921,
+      "pnl_usd": 5.1063,
+      "equity_after": 143.4088
     }
   ],
   "trades_today": {
-    "date": "2026-12-28",
-    "count": 1
+    "date": "2026-12-31",
+    "count": 0
   },
-  "last_processed_candle_ms": 1798707599999
+  "last_processed_candle_ms": 1798736399999
 }
