@@ -3,8 +3,8 @@
   "equity": 100.0,
   "trades": [],
   "trades_today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "count": 0
   },
-  "last_processed_candle_ms": 1798675199999
+  "last_processed_candle_ms": 1798700399999
 }
