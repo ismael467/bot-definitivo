@@ -114,8 +114,8 @@
     }
   ],
   "trades_today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "count": 0
   },
-  "last_processed_candle_ms": 1798757999999
+  "last_processed_candle_ms": 1798783199999
 }
