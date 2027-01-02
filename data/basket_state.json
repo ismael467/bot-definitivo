@@ -1,5 +1,11 @@
 {
-  "position": null,
+  "position": {
+    "coin": "ETH",
+    "side": "long",
+    "entry_price": 1547.9,
+    "entry_ms": 1798855199999,
+    "extreme": 1550.7
+  },
   "equity": 113.62226556495567,
   "trades": [
     {
@@ -202,8 +208,8 @@
     }
   ],
   "trades_today": {
-    "date": "2027-01-01",
-    "count": 0
+    "date": "2027-01-02",
+    "count": 1
   },
-  "last_processed_candle_ms": 1798844399999
+  "last_processed_candle_ms": 1798869599999
 }
